@@ -1,4 +1,4 @@
-# Transformación Educativa Mediante Ecosistemas Digitales: Un Análisis Crítico de las Nuevas Tendencias TIC
+# Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 
 **Grupo:** Aura Digital — Estética Moderna y Vanguardia Tecnológica  
 **Integrantes:** Virginia Ramos e Irene Jaramillo  
