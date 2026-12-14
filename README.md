@@ -159,12 +159,11 @@ En la práctica académica actual, docentes y estudiantes articulan asistentes a
 ---
 ## 5. Referencias Bibliográficas
 
-Comisión Europea. (2022). Marco europeo para la competencia digital de los educadores: DigCompEdu. Oficina de Publicaciones de la Unión Europea. https://doi.org/10.2760/159770
+Bibliografía
+Camacho, B. (2026). Ecosistemas Pedagógicos influidos por la Inteligencia Artificial: Transformaciones, Desafíos y Oportunidades para la Educación Superior: Pedagogical Ecosystems Influenced by Artificial Intelligence: Transformations, Challenges, and Opportunities for Higher Education. Prisma ODS: Revista Multidisciplinaria sobre Desarrollo Sostenible, 5(5), 700–717. https://doi.org/10.65011/prismaods.v5.i5.384
 
-Mayer, R. E. (2021). Multimedia learning (3.ª ed.). Cambridge University Press. https://doi.org/10.1017/9781316986837
+Juárez Osorio, O. L., Flores Mayorga, C. A., Venegas Quintana, O., & Rodríguez Estrella, D. A. (2026). Ecosistemas digitales de aprendizaje en la educación superior: perspectivas innovadoras para el desarrollo de competencias y la transformación pedagógica. Journal of Multidisciplinary Novel Journeys & Explorations, 4(1), 1–27. https://doi.org/10.63688/9z69ra06 (Obra original publicada en as Digital learning ecosystems in higher education: innovative perspectives for skills development and pedagogical transformation)
 
-OCDE. (2023). Innovating education and educating for innovation: The power of digital technologies and skills. OECD Publishing. https://doi.org/10.1787/9789264265097-en
+Lumbi Salazar, F. O., Guaranga Rochina, P. A., Quimbiulco Andrango, E. D., & Chávez Lucero, M. de J. (2025). Transformación Digital en la Educación Superior: Impacto de las Tecnologías Emergentes en los Procesos De Aprendizaje. Ibero Ciencias - Revista Científica y Académica - ISSN 3072-7197, 4(3), 518–526. https://doi.org/10.63371/ic.v4.n3.a134 (Obra original publicada en as Digital Transformation in Higher Education: The Impact of Emerging Technologies on Learning Processes)
 
-Selwyn, N. (2020). Should robots replace teachers? AI and the future of education. Polity Press.
-
-UNESCO. (2023). Guidance for generative AI in education and research. UNESCO Publishing. https://unesdoc.unesco.org/ark:/48223/pf0000386693
+Prado Ortega, M. X., Carvajal-Romero, H. R., Centeno-Sandoval, M. A., & Chamba-Ojeda, S. del P. (2025). Ecosistema de Aprendizaje Digital: Diseño de Espacio Educativo para Favorecer el Proceso de Formación Superior. Revista Tecnológica-Educativa Docentes 2.0, 18(1), 301–316. https://doi.org/10.37843/rted.v18i1.608
