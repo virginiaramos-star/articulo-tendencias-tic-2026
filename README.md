@@ -1,6 +1,6 @@
 # Transformación Educativa Mediante Ecosistemas Digitales: Un Análisis Crítico de las Nuevas Tendencias TIC
 
-**Grupo:** Aura Digital — Estética Moderna y Vanguardia Tecnológica 
+**Grupo:** Aura Digital — Estética Moderna y Vanguardia Tecnológica  
 **Integrantes:** Virginia Ramos e Irene Jaramillo  
 **Asignatura:** Diseño de Recursos Multimedia  
 **Institución:** Universidad Tecnológica OTEIMA  
