@@ -34,7 +34,8 @@ El sustento técnico de las herramientas educativas emergentes se apoya en la in
 
 En este marco, la articulación entre ejes formativos y tendencias tecnológicas puede sintetizarse en el siguiente modelo conceptual:
 
-
+<center>
+  <pre class="mermaid">
 flowchart TB
     INF["🌐 Acceso Amplio a Información y Plataformas"]
 
@@ -75,3 +76,12 @@ flowchart TB
     class A,B,C,D,E tend;
     class COND cond;
     class RES res;
+  </pre>
+</center>
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: true });
+</script>
+
+---
