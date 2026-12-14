@@ -22,7 +22,7 @@ La expansión de las nuevas tendencias TIC en la educación universitaria y la s
 
 <p align="center">
 “La verdadera revolución de las TIC no reside en llenar las aulas de pantallas, sino en transformar el acceso ilimitado a la información en pensamiento crítico, empatía y ciudadanía global dentro de una sociedad digital en constante evolución.” 
-  <br>
+  <br>   <br>
   <img src="imagen.jpeg" alt="Estudiantes trabajando con tecnología educativa" width="450" />
 </p>
 
