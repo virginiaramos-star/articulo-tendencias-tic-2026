@@ -85,3 +85,83 @@ flowchart TB
 </script>
 
 ---
+### 3.2 Aplicaciones Prácticas y Tendencias Clave
+En la práctica académica actual, docentes y estudiantes articulan asistentes analíticos, simulaciones inmersivas, módulos flexibles y repositorios abiertos. Haz clic en cada bloque para desplegar su análisis pedagógico y social:
+
+<details>
+<summary><strong>🤖 Inteligencia Artificial Generativa y Tutores Adaptativos</strong> — <em>Acompañamiento conversacional y ajuste de ritmo</em></summary>
+<br>
+<p><strong>Dinámica educativa:</strong> Permite contar con tutores y asistentes capaces de formular preguntas guía, proponer rutas de estudio, ofrecer retroalimentación formativa y ajustar el nivel de complejidad según el desempeño y las necesidades de cada estudiante.</p>
+<p><strong>Implicación social y crítica:</strong> Facilita el acceso rápido a explicaciones y borradores, pero exige cultivar el pensamiento crítico para verificar datos, detectar sesgos o respuestas imprecisas y evitar delegar en la máquina el razonamiento propio.</p>
+</details>
+
+---
+
+<details>
+<summary><strong>🥽 Realidad Extendida (XR), Simulaciones y Gamificación</strong> — <em>Práctica inmersiva y visualización situada</em></summary>
+  <br>
+<p><strong>Dinámica educativa:</strong> Integra realidad virtual, aumentada y mixta, junto con simulaciones y dinámicas lúdicas, para explorar modelos tridimensionales, ensayar prácticas complejas en entornos seguros y analizar situaciones o dilemas con mayor implicación experiencial.</p>
+<p><strong>Implicación social y crítica:</strong> Amplía la comprensión espacial y la empatía al acercar escenarios difíciles de observar en persona, aunque requiere cuidar la accesibilidad, el costo de los equipos y la brecha de infraestructura para que no quede limitada a unos pocos.</p>
+</details>
+
+---
+
+<details>
+<summary><strong>🧩 Microaprendizaje, Ecosistemas Modulares y Credenciales Digitales</strong> — <em>Flexibilidad formativa y validación de saberes</em></summary>
+  <br>
+<p><strong>Dinámica educativa:</strong> Organiza contenidos en unidades breves y módulos flexibles que acompañan el estudio continuo y permiten respaldar competencias específicas mediante credenciales o insignias verificables.</p>
+<p><strong>Implicación social y crítica:</strong> Responde a trayectorias de aprendizaje más variadas y a la actualización constante, pero necesita integrarse dentro de marcos formativos amplios para no fragmentar el saber ni caer en una acumulación superficial de insignias.</p>
+</details>
+
+---
+
+<details>
+<summary><strong>☁️ Computación en la Nube, Colaboración Abierta y Cultura Open Source</strong> — <em>Co-creación y publicación en red</em></summary>
+  <br>
+<p><strong>Dinámica educativa:</strong> Facilita el trabajo en equipo a distancia, el control de versiones y la publicación de proyectos o portafolios en plataformas abiertas como GitHub y GitHub Pages, haciendo visible el proceso de construcción y mejora del trabajo.</p>
+<p><strong>Implicación social y crítica:</strong> Fomenta la transparencia, el intercambio de recursos y la participación en comunidades abiertas, siempre que se cuide la privacidad de los datos compartidos y se mantenga una postura crítica frente a la dependencia de plataformas externas.</p>
+</details>
+
+---
+
+<details>
+<summary><strong>🛡️ Ciberseguridad Educativa, Protección de Datos y Ética Digital</strong> — <em>Resguardo de identidad y confianza social</em></summary>
+  <br>
+<p><strong>Dinámica educativa:</strong> Promueve el cuidado de cuentas, contraseñas y datos personales, el uso responsable de plataformas y el contraste riguroso de fuentes y contenidos manipulados o generados sintéticamente.</p>
+<p><strong>Implicación social y crítica:</strong> Sostiene la confianza en los entornos digitales y protege derechos fundamentales —especialmente de estudiantes y grupos vulnerables—, convirtiendo la prevención, la privacidad y la ética en pilares de la ciudadanía digital.</p>
+</details>
+
+---
+
+### 3.3 Tabla Comparativa de Impacto Pedagógico
+
+| Tendencia TIC | Impacto en el aula y el aprendizaje | Impacto en la sociedad digital | Impacto en el pensamiento crítico, empatía y ciudadanía | Riesgo o limitación a vigilar |
+| :--- | :--- | :--- | :--- | :--- |
+| **IA Generativa y tutores adaptativos** | Acompañamiento guiado, retroalimentación ágil y ajuste de dificultad | Transforma rutinas de búsqueda, redacción y apoyo cognitivo | Exige criterio para verificar respuestas y no delegar el juicio propio | Dependencia cognitiva, sesgos y errores fácticos |
+| **Realidad Extendida (XR), simulaciones y gamificación** | Práctica segura, modelos 3D y escenarios interactivos | Amplía la simulación técnica, cultural y de capacitación | Favorece la empatía situacional y la comprensión de contextos diversos | Costos de equipos, fatiga y brecha de acceso |
+| **Microaprendizaje y credenciales digitales** | Unidades breves, rutas flexibles y registros verificables | Impulsa la actualización continua y trayectorias diversas | Requiere conectar saberes puntuales con una visión integral y ética | Fragmentación del saber y saturación de credenciales |
+| **Computación en la nube y *Open Source*** | Trabajo colaborativo, control de versiones y portafolios web | Fortalece la apertura del conocimiento y la creación compartida | Promueve la corresponsabilidad, la transparencia y el cuidado de datos | Curva técnica y dependencia de plataformas externas |
+| **Ciberseguridad y ética digital** | Cuidado de cuentas, datos personales y verificación de fuentes | Respalda la confianza digital, la privacidad y la prevención de fraudes | Sustenta la ciudadanía global mediante ética, respeto y protección mutua | Ingeniería social, filtraciones y desinformación |
+
+---
+
+## 4. Conclusiones y Prospectiva
+
+- Centralidad pedagógica sobre el instrumentalismo tecnológico: El valor transformador de las nuevas tendencias TIC en la educación superior no depende de multiplicar pantallas ni de adoptar herramientas por novedad, sino de orientar cada avance tecnológico hacia objetivos formativos auténticos y experiencias de aprendizaje profundo.
+
+- Formación integral en pensamiento crítico, empatía y ética algorítmica: La integración de sistemas de inteligencia artificial, simulaciones y entornos conectados exige formar profesionales capaces de verificar información, detectar sesgos, comprender realidades diversas y actuar con responsabilidad ciudadana.
+
+- Sostenibilidad, ciberseguridad y democratización del conocimiento: Resulta prioritario impulsar ecosistemas abiertos, prácticas sólidas de protección de datos y modelos inclusivos que garanticen que la innovación digital reduzca brechas sociales en lugar de ampliarlas.
+
+---
+## 5. Referencias Bibliográficas
+
+Comisión Europea. (2022). Marco europeo para la competencia digital de los educadores: DigCompEdu. Oficina de Publicaciones de la Unión Europea. https://doi.org/10.2760/159770
+
+Mayer, R. E. (2021). Multimedia learning (3.ª ed.). Cambridge University Press. https://doi.org/10.1017/9781316986837
+
+OCDE. (2023). Innovating education and educating for innovation: The power of digital technologies and skills. OECD Publishing. https://doi.org/10.1787/9789264265097-en
+
+Selwyn, N. (2020). Should robots replace teachers? AI and the future of education. Polity Press.
+
+UNESCO. (2023). Guidance for generative AI in education and research. UNESCO Publishing. https://unesdoc.unesco.org/ark:/48223/pf0000386693
