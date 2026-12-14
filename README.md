@@ -160,7 +160,6 @@ En la práctica académica actual, docentes y estudiantes articulan asistentes a
 ---
 ## 5. Referencias Bibliográficas
 
-Bibliografía
 Camacho, B. (2026). Ecosistemas Pedagógicos influidos por la Inteligencia Artificial: Transformaciones, Desafíos y Oportunidades para la Educación Superior: Pedagogical Ecosystems Influenced by Artificial Intelligence: Transformations, Challenges, and Opportunities for Higher Education. Prisma ODS: Revista Multidisciplinaria sobre Desarrollo Sostenible, 5(5), 700–717. https://doi.org/10.65011/prismaods.v5.i5.384
 
 Juárez Osorio, O. L., Flores Mayorga, C. A., Venegas Quintana, O., & Rodríguez Estrella, D. A. (2026). Ecosistemas digitales de aprendizaje en la educación superior: perspectivas innovadoras para el desarrollo de competencias y la transformación pedagógica. Journal of Multidisciplinary Novel Journeys & Explorations, 4(1), 1–27. https://doi.org/10.63688/9z69ra06 (Obra original publicada en as Digital learning ecosystems in higher education: innovative perspectives for skills development and pedagogical transformation)
